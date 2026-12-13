@@ -7,8 +7,6 @@
 
 <a href="https://www.linkedin.com/in/ledesma-ruben/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/rubenledesma10?tab=repositories"><img src="https://img.shields.io/badge/Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos" /></a>
-<img src="https://komarev.com/ghpvc/?username=rubenledesma10&style=for-the-badge&color=2C5364&label=VISITAS" alt="Visitas" />
-
 </div>
 
 ---
