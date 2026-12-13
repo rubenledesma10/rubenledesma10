@@ -58,11 +58,23 @@
 
 ## 💼 Experiencia
 
-| Empresa / Programa | Rol | Proyecto |
+- 🏢 **Mate SD** (Mate Soluciones Digitales): Desarrollador Java Backend
+- 🚀 **NoCountry**: Desarrollador Java Backend en [**Aware Gaming**](https://github.com/rubenledesma10/awareGaming), casino virtual pensado para ayudar a personas con dificultades con el juego y las apuestas
+- 🚀 **NoCountry**: Desarrollador Java Backend en [**LookingProf**](https://github.com/rubenledesma10/lookingProf), plataforma para promocionar servicios de profesionales
+
+---
+
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué es | Stack |
 |---|---|---|
-| **Mate SD** (Mate Soluciones Digitales) | Desarrollador Java Backend | — |
-| **NoCountry** | Desarrollador Java Backend | **Aware Gaming**: casino virtual pensado para ayudar a personas con dificultades con el juego y las apuestas |
-| **NoCountry** | Desarrollador Java Backend | **LookingProf**: plataforma para promocionar servicios de profesionales |
+| [tienda_electrodomesticos_microservicios](https://github.com/rubenledesma10/tienda_electrodomesticos_microservicios) | Tienda de electrodomésticos con arquitectura de microservicios | Java, Spring Boot, Spring Cloud, MySQL, Docker |
+| [tiendaComercio_springBoot](https://github.com/rubenledesma10/tiendaComercio_springBoot) | Tienda de bazar con API REST | Java, Spring Boot, Hibernate, Postman, MySQL, Docker |
+| [tp-nestjs](https://github.com/rubenledesma10/tp-nestjs) | Trabajo práctico con NestJS | TypeScript, NestJS |
+| [react-equiposdefutbol](https://github.com/rubenledesma10/react-equiposdefutbol) | App web sobre equipos de fútbol | React, JavaScript |
+| [mechanical-workshop_flask](https://github.com/rubenledesma10/mechanical-workshop_flask) | Sistema para taller mecánico | Python, Flask |
+
+👉 [Ver todos mis repositorios](https://github.com/rubenledesma10?tab=repositories)
 
 ---
 
@@ -73,16 +85,6 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=rubenledesma10&show_icons=true&hide_border=true&theme=transparent&title_color=2C9CDB&icon_color=2C9CDB&text_color=8b949e" alt="Estadísticas" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubenledesma10&layout=compact&hide_border=true&theme=transparent&title_color=2C9CDB&text_color=8b949e" alt="Lenguajes más usados" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rubenledesma10&theme=transparent&hide_border=true&stroke=2C9CDB&ring=2C9CDB&fire=2C9CDB&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="Racha de contribuciones" />
-
-</div>
-
----
-
-## 🏆 Trofeos
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rubenledesma10&theme=onedark&no-bg=true&margin-w=10&margin-h=10" alt="Trofeos de GitHub" /></a>
 </div>
 
 ---
