@@ -1,84 +1,94 @@
-<h1 align="center">Hola 👋, me llamo Rubén Ledesma</h1>
-<h2 align="center">Desarrollador de Software</h2>
-
-<h3 align="left">👨🏾‍💻 Lenguajes y Herramientas:</h3>
-<dl>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    💻 Backend: Java | <b>Spring Boot</b> | <b>Microservicios con Spring Cloud</b> | <b>Spring Security</b> | Python | <b>Flask</b>
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    💻 Frontend: HTML5 | CSS3 | JavaScript | Bootstrap
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    💻 Base de datos: MySQL - PostgreSQL 
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    💻 Herramientas: Docker | Postman | Git | Scrum
-  </dd>
-</dl>
-<br> 
-
-<h3 align="left">✅ Acerca de Mí:</h3>
-<dl>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    🧉 Estudiante avanzado de Desarrollo de Software, con experiencia como Desarrollador Java Backend. Deseo seguir desarrollándome en el área de desarrollo de software, particularmente como desarrollador backend o desarrollador full stack, donde pueda aplicar mis conocimientos y seguir aprendiendo en entornos dinámicos y colaborativos. Enfocado en crecer profesionalmente y aportar valor al equipo con mi compromiso y habilidades técnicas.
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    🧉 Me considero una persona responsable, honesta, organizada, predispuesta a tareas, comprometido con el trabajo, con buena capacidad de comunicación y adaptación.
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    🧉 En lo personal, me siento muy cómodo trabajando en equipo y me adapto fácilmente a distintos entornos. Me gusta superarme constantemente, estar en continua formación y crecer tanto personalmente como profesionalmente.
-  </dd>
-</dl>
-<br>  
-
-<h3 align="left">✅ Experiencia:</h3>
-<dl>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    🧉 Mate SD (Mate Soluciones Digitales): Desarrollador Java Backend 
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    🧉 NoCountry: Desarrollador Java Backend | Aware Gaming (Casino virtual, destinado a ayudar a personas que enfrentan dificultades con el juego y las apuestas)
-  </dd>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    🧉 NoCountry: Desarrollador Java Backend | LookingProf (Plataforma para promocionar servicios de Profesionales)
-  </dd>
-</dl>
-<br>
-
-<h3 align="left">✅ Proyectos:</h3>
-<dl>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    🧉 Todos mis proyectos están <a href="https://github.com/rubenledesma10?tab=repositories" target="_blank">acá</a>
-  </dd>
-</dl>
-<br>
-
-<h3 align="left">✅ Contacta conmigo:</h3>
-<dl>
-  <dd>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
-    🧉 <a href="https://www.linkedin.com/in/ledesma-ruben/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rubén-ledesma" height="30" width="40" /></a>
-  </dd>
-</dl> 
-<br>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rubenledesma10&theme=onedark&no-bg=true&margin-w=10&margin-h=10" alt="Trofeos de GitHub de Rubén Ledesma" /></a> 
-</p>
-<br>
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rubén%20Ledesma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software%20%7C%20Java%20Backend&descSize=20&descAlignY=60" alt="Header" />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubenledesma10&layout=compact&hide_border=true&theme=transparent" alt="Lenguajes más usados por Rubén Ledesma" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C9CDB&center=true&vCenter=true&width=600&lines=Backend+con+Java+%26+Spring+Boot;Microservicios+con+Spring+Cloud;Siempre+aprendiendo+y+creciendo+%F0%9F%9A%80)](https://git.io/typing-svg)
+
+<a href="https://www.linkedin.com/in/ledesma-ruben/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/rubenledesma10?tab=repositories"><img src="https://img.shields.io/badge/Mis%20proyectos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos" /></a>
+<img src="https://komarev.com/ghpvc/?username=rubenledesma10&style=for-the-badge&color=2C5364&label=VISITAS" alt="Visitas" />
+
 </div>
+
+---
+
+## 👋 Sobre mí
+
+🧉 Estudiante avanzado de **Desarrollo de Software** con experiencia como **Desarrollador Java Backend**.
+🎯 Busco seguir creciendo como **desarrollador backend o full stack**, en entornos dinámicos y colaborativos donde pueda aplicar lo que sé y seguir aprendiendo.
+🤝 Responsable, honesto, organizado y con buena comunicación. Me siento muy cómodo trabajando en equipo y me adapto rápido a distintos entornos.
+📚 Me gusta superarme constantemente y estar en formación continua.
+
+---
+
+## 🛠️ Stack y herramientas
+
+**💻 Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+
+**🎨 Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**🗄️ Bases de datos**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**🧰 Herramientas**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
+
+---
+
+## 💼 Experiencia
+
+| Empresa / Programa | Rol | Proyecto |
+|---|---|---|
+| **Mate SD** (Mate Soluciones Digitales) | Desarrollador Java Backend | — |
+| **NoCountry** | Desarrollador Java Backend | **Aware Gaming**: casino virtual pensado para ayudar a personas con dificultades con el juego y las apuestas |
+| **NoCountry** | Desarrollador Java Backend | **LookingProf**: plataforma para promocionar servicios de profesionales |
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rubenledesma10&show_icons=true&hide_border=true&theme=transparent&title_color=2C9CDB&icon_color=2C9CDB&text_color=8b949e" alt="Estadísticas" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubenledesma10&layout=compact&hide_border=true&theme=transparent&title_color=2C9CDB&text_color=8b949e" alt="Lenguajes más usados" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rubenledesma10&theme=transparent&hide_border=true&stroke=2C9CDB&ring=2C9CDB&fire=2C9CDB&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="Racha de contribuciones" />
+
+</div>
+
+---
+
+## 🏆 Trofeos
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rubenledesma10&theme=onedark&no-bg=true&margin-w=10&margin-h=10" alt="Trofeos de GitHub" /></a>
+</div>
+
+---
+
+## 📫 Contacto
+
+¿Charlamos? Escribime por [LinkedIn](https://www.linkedin.com/in/ledesma-ruben/) o mirá todos mis proyectos [acá](https://github.com/rubenledesma10?tab=repositories).
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="Footer" />
