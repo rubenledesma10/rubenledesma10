@@ -70,9 +70,9 @@
 |---|---|---|
 | [tienda_electrodomesticos_microservicios](https://github.com/rubenledesma10/tienda_electrodomesticos_microservicios) | Tienda de electrodomésticos con arquitectura de microservicios | Java, Spring Boot, Spring Cloud, MySQL, Docker |
 | [tiendaComercio_springBoot](https://github.com/rubenledesma10/tiendaComercio_springBoot) | Tienda de bazar con API REST | Java, Spring Boot, Hibernate, Postman, MySQL, Docker |
-| [tp-nestjs](https://github.com/rubenledesma10/tp-nestjs) | Trabajo práctico con NestJS | TypeScript, NestJS |
-| [react-equiposdefutbol](https://github.com/rubenledesma10/react-equiposdefutbol) | App web sobre equipos de fútbol | React, JavaScript |
-| [mechanical-workshop_flask](https://github.com/rubenledesma10/mechanical-workshop_flask) | Sistema para taller mecánico | Python, Flask |
+| [GoTour](https://github.com/rubenledesma10/GoTour) | Aplicación web para turistas de Maipú, Mendoza: con un QR en los Centros de Información Turística se accede a un mapa interactivo de bodegas, restaurantes, museos y alojamientos | Python, Flask, MySQL, Jinja2, Bootstrap, JavaScript, Postman |
+| [paciente360](https://github.com/rubenledesma10/paciente360) | Plataforma de gestión de pacientes y turnos médicos, con roles de médico, enfermero, paciente, administrativo y administrador | React (Vite), Material UI, Flask, SQLAlchemy, JWT, MySQL |
+| [Sistema de turnos](https://github.com/rodrigoespinosa177/tp-integrador-salud) | Sistema de turnos médicos y signos vitales con microservicios y API Gateway, con paneles para paciente, enfermero y administrador | NestJS, MongoDB, GraphQL, React (Vite), Docker |
 
 👉 [Ver todos mis repositorios](https://github.com/rubenledesma10?tab=repositories)
 
